@@ -13,4 +13,4 @@
 
 ## 미실행
 
-새 CSV 전체를 OpenAI 임베딩 API로 보내는 벡터 DB 재구축과 실제 OpenAI/Tavily 질문 응답은 실행하지 않았습니다. 자동 승인 검토가 전체 CSV 데이터 외부 전송을 허용하지 않아 `chroma_db_v2`는 아직 생성되지 않았습니다. 이 테스트는 전체 데이터 전송 승인 후 `python scripts/build_vector_db.py --rebuild`를 실행해야 완료됩니다. 기존 `chroma_db`는 보존되어 있습니다.
+새 CSV 전체를 OpenAI 임베딩 API로 보내는 벡터 DB 재구축과 실제 OpenAI/Tavily 질문 응답은 실행하지 않았습니다. 자동 승인 검토가 전체 CSV 데이터 외부 전송을 허용하지 않아 `chroma_db`는 아직 생성되지 않았습니다. 이 테스트는 전체 데이터 전송 승인 후 `python scripts/build_vector_db.py --rebuild`를 실행해야 완료됩니다. 기존 `chroma_db`는 보존되어 있습니다.
