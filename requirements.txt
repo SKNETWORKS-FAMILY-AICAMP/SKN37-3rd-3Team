@@ -1,0 +1,9 @@
+# Python 3.11+ (tested with Python 3.12)
+streamlit==1.68.0
+langchain==1.5.2
+langgraph==1.2.13
+langchain-openai==1.8.8
+langchain-tavily==0.2.18
+chromadb==1.5.9
+pandas==2.3.3
+python-dotenv==1.2.4
