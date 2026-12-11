@@ -138,16 +138,6 @@
 | 🔴 `toxic` | 105종 | 반려동물 유독 식물 (`toxic_principles`, `clinical_signs` 포함) |
 | 🟢 `safe` | 88종 | ASPCA 기준 무독성 식물 |
 
-### 4-4. 정확성·완전성 검증
-
-| 검증 항목 | 결과 |
-| --- | --- |
-| 빈 `rag_context_chunk` | plants 0 · pests 0 · diseases 0 |
-| `document_id` 중복 | pests 0 · diseases 0 |
-| 독성 분포 | `unknown` 401 · `toxic` 105 · `safe` 88 (미확인은 무독성으로 단정하지 않음) |
-| 벡터 DB 적재 검증 | 구축 후 컬렉션 3개의 문서 수를 확인하고, 0건이면 실패 처리 |
-| 재현성 | 구축 시 원본 CSV의 SHA-256과 컬렉션별 건수를 `project_t_manifest.json`에 기록 |
-
 #### ④ RAG 청크 구성 및 ChromaDB 컬렉션 설계
 
 ##### 청크 전략: 식물 1종 = 통합 청크 1개 (`rag_context_chunk`)
